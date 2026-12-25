@@ -23,7 +23,7 @@ jobs:
       - name: Set up Ruby
         uses: ruby/setup-ruby@d04e0ade5751d863a3a446549819cebffb0a6973 # v1.349.0
         with:
-          ruby-version: '4.0'
+          ruby-version: '4.1'
       # Only the linters: the full bundle needs JRuby + Logstash (see unit-test).
       # Versions are read from the gemspec dev dependencies (kept current by Renovate).
       # Public rubygems.org on purpose: this is a public OSS repo on GitHub-hosted
